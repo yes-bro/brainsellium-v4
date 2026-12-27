@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "brainsellium",
+  "version": "${version}",
+  "name": "brainsellium-V4",
+  "environment": "client",
+  "entrypoints": { "meteor": ["dev.brainsellium.Brainsellium"] },
+  "depends": { "java": ">=21", "minecraft": ["${mc_version}"], "meteor-client": "*" }
+}
